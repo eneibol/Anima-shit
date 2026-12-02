@@ -103,7 +103,7 @@ MAX_LOG_LINES = 500
 
 
 ROOT = Path(__file__).resolve().parent
-PORTABLE_PYTHON = ROOT / "python_embeded" / "python.exe"
+PORTABLE_PYTHON = "python"
 
 TRAIN_BASE = ROOT / "training"
 OUTPUT_BASE = TRAIN_BASE / "output"
