@@ -103,7 +103,7 @@ MAX_LOG_LINES = 500
 
 
 ROOT = Path(__file__).resolve().parent
-PORTABLE_PYTHON = "python"
+PORTABLE_PYTHON = Path("/usr/local/bin/python").resolve()
 
 TRAIN_BASE = ROOT / "training"
 OUTPUT_BASE = TRAIN_BASE / "output"
